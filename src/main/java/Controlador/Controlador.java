@@ -8,7 +8,10 @@ import Modelo.Rectangulo;
  *
  * @author usuario
  */
+
+
 public class Controlador {
+
     private Rectangulo r;
 
     public void crearRectangulo(int x1, int y1, int x2, int y2) {
@@ -19,6 +22,14 @@ public class Controlador {
         return r.calcularArea();
     }
 
+    public void escalar(int valor) {
+        r.escalar(valor);
+    }
+
+    public boolean verificarPunto(int x, int y) {
+        return r.contienePunto(x, y);
+    }
+
     public void moverHorizontal(int u) {
         r.moverHorizontal(u);
     }
@@ -27,11 +38,7 @@ public class Controlador {
         r.moverVertical(u);
     }
 
-    public void escalar(int v) {
-        r.escalar(v);
-    }
-
-    public boolean verificarPunto(int x, int y) {
-        return r.contienePunto(x, y);
+    public Rectangulo getRectangulo() {
+        return r;
     }
 }

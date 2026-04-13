@@ -16,10 +16,10 @@ public class RectanguloColor extends Rectangulo {
         super(x1, y1, x2, y2);
         this.color = color;
     }
-//sobre escritura
+
     @Override
     public String toString() {
-        return "Rectángulo de color: " + color;
+        return "Rectángulo color: " + color;
     }
 }
  

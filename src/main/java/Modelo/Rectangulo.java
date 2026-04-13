@@ -23,8 +23,8 @@ public class Rectangulo {
     }
 
     public void escalar(int valor) {
-        x2 += valor;
-        y2 += valor;
+        x2 = x1 + (x2 - x1) * valor;
+        y2 = y1 + (y2 - y1) * valor;
     }
 
     public boolean contienePunto(int x, int y) {
@@ -41,4 +41,9 @@ public class Rectangulo {
         y1 += unidades;
         y2 += unidades;
     }
+
+    public int getX1() { return x1; }
+    public int getY1() { return y1; }
+    public int getX2() { return x2; }
+    public int getY2() { return y2; }
 }
