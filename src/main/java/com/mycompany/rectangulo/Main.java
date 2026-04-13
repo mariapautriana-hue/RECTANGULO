@@ -3,7 +3,7 @@
  */
 
 package com.mycompany.rectangulo;
-
+import Vista.Vista;
 /**
  *
  * @author usuario
@@ -11,6 +11,6 @@ package com.mycompany.rectangulo;
 public class Main {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        new Vista().setVisible(true);
     }
 }
